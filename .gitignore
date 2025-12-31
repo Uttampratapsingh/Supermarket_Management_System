@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+dist/
+build/
+/public/build
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Misc
+*.log
+*.sqlite
+
+# Project-specific node_modules (explicit)
+/supermarket-backend/node_modules/
+/supermarket-frontend/node_modules/
